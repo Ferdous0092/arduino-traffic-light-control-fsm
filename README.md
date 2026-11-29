@@ -111,10 +111,3 @@ Use current-limiting resistors for all external LEDs, connect the push-button be
 
 See [docs/VALIDATION.md](docs/VALIDATION.md) for a reproducible testing checklist.
 
-## Credits and use
-
-This repository is a **curated presentation of supplied coursework**, not a claim of exclusive authorship. One diagram in the supplied archive attributes work to **Md Razin**; that diagram was not included here. Ownership of individual coursework artifacts and permission for wider distribution should be confirmed before treating them as exclusively authored. See [docs/PROVENANCE.md](docs/PROVENANCE.md).
-
-**License:** No license was included in the original archive. No open-source license has been assigned automatically.
-
-**Keywords:** Arduino · Embedded C++ · finite-state machines · GPIO · pedestrian crossing · traffic signals · control logic
